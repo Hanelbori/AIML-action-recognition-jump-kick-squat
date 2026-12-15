@@ -1,0 +1,21 @@
+{
+  "exp": "E6",
+  "change": "학습: 좌우 반전 증강",
+  "eval": "LOVO 5-fold",
+  "model": "cnn",
+  "n_features": 102,
+  "input_shape": "(B, 30, 102)",
+  "n_params": 53699,
+  "train_acc": 0.997,
+  "n_seeds": 3,
+  "val_acc_mean": 0.857,
+  "val_acc_std": 0.195,
+  "seed_std": 0.046,
+  "val_acc_min": 0.484,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.827,
+  "recall_jump": 0.906,
+  "recall_kick": 0.644,
+  "recall_squat": 1.0,
+  "most_confused": "kick→squat (55)"
+}

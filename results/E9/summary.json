@@ -1,0 +1,23 @@
+{
+  "exp": "E9",
+  "change": "데이터: E3 기준, 정면(20° 미만) 스쿼트 영상 추가 (데이터셋 v2)",
+  "data": "v2",
+  "n_videos": 17,
+  "eval": "LOVO 7-fold",
+  "model": "mlp",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.854,
+  "val_acc_std": 0.156,
+  "seed_std": 0.003,
+  "val_acc_min": 0.577,
+  "val_acc_max": 0.994,
+  "pooled_val_acc": 0.851,
+  "recall_jump": 0.957,
+  "recall_kick": 0.869,
+  "recall_squat": 0.787,
+  "most_confused": "squat→kick (59)"
+}

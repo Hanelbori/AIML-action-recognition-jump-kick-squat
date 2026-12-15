@@ -1,0 +1,21 @@
+{
+  "exp": "E1",
+  "change": "평가: 단일 분할 → 영상 단위 교차검증(leave-one-video-out)",
+  "eval": "LOVO 5-fold",
+  "model": "mlp",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.869,
+  "val_acc_std": 0.106,
+  "seed_std": 0.018,
+  "val_acc_min": 0.743,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.869,
+  "recall_jump": 0.99,
+  "recall_kick": 0.807,
+  "recall_squat": 0.817,
+  "most_confused": "kick→jump (47)"
+}

@@ -1,0 +1,21 @@
+{
+  "exp": "E5",
+  "change": "모델: MLP → 시간축 1D-CNN",
+  "eval": "LOVO 5-fold",
+  "model": "cnn",
+  "n_features": 102,
+  "input_shape": "(B, 30, 102)",
+  "n_params": 53699,
+  "train_acc": 0.997,
+  "n_seeds": 3,
+  "val_acc_mean": 0.873,
+  "val_acc_std": 0.186,
+  "seed_std": 0.011,
+  "val_acc_min": 0.511,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.841,
+  "recall_jump": 0.956,
+  "recall_kick": 0.652,
+  "recall_squat": 0.99,
+  "most_confused": "kick→squat (65)"
+}

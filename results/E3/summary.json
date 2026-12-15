@@ -1,0 +1,21 @@
+{
+  "exp": "E3",
+  "change": "전처리: 방향(yaw)·몸통 길이 정규화 + 특징 표준화",
+  "eval": "LOVO 5-fold",
+  "model": "mlp",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.926,
+  "val_acc_std": 0.117,
+  "seed_std": 0.006,
+  "val_acc_min": 0.692,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.951,
+  "recall_jump": 0.983,
+  "recall_kick": 0.925,
+  "recall_squat": 0.955,
+  "most_confused": "kick→squat (14)"
+}

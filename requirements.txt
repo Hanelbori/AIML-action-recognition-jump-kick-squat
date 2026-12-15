@@ -1,0 +1,10 @@
+# Python 3.11 (개발 환경: conda env, Python 3.11.16)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+opencv-python>=4.8
+torch>=2.0
+mediapipe==0.10.21   # mp.solutions(구버전 API)가 있는 버전
+pytubefix>=8.0   # 유튜브 변경으로 다운로드가 막히면 pip install -U pytubefix

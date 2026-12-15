@@ -1,0 +1,21 @@
+{
+  "exp": "E0",
+  "change": "베이스라인 (제공 MLP, 원본 world 좌표, 무작위 영상 분할)",
+  "eval": "무작위 분할 x5",
+  "model": "mlp",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.979,
+  "val_acc_std": 0.026,
+  "seed_std": 0.0,
+  "val_acc_min": 0.941,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.982,
+  "recall_jump": 0.94,
+  "recall_kick": 1.0,
+  "recall_squat": 1.0,
+  "most_confused": "jump→squat (12)"
+}

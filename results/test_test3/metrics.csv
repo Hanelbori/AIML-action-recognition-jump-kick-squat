@@ -1,0 +1,4 @@
+﻿model,windows,windows_with_gt,test_acc,recall_jump,recall_kick,recall_squat
+E0,105,66,0.485,1.0,1.0,0.056
+E3,105,66,0.682,1.0,0.944,0.444
+E9,105,66,0.985,1.0,0.944,1.0

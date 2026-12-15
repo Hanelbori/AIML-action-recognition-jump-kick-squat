@@ -1,0 +1,21 @@
+{
+  "exp": "E7",
+  "change": "모델: E3 기준 MLP에 Dropout(0.5) 추가 (과적합 완화)",
+  "eval": "LOVO 5-fold",
+  "model": "mlp_drop",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 0.999,
+  "n_seeds": 3,
+  "val_acc_mean": 0.923,
+  "val_acc_std": 0.135,
+  "seed_std": 0.002,
+  "val_acc_min": 0.654,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.952,
+  "recall_jump": 0.983,
+  "recall_kick": 0.918,
+  "recall_squat": 0.97,
+  "most_confused": "kick→squat (19)"
+}

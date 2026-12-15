@@ -1,0 +1,21 @@
+{
+  "exp": "E4",
+  "change": "입력: 이미지 좌표의 골반·발목 높이 추가 (점프 정보)",
+  "eval": "LOVO 5-fold",
+  "model": "mlp",
+  "n_features": 102,
+  "input_shape": "(B, 30, 102)",
+  "n_params": 400259,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.926,
+  "val_acc_std": 0.111,
+  "seed_std": 0.01,
+  "val_acc_min": 0.705,
+  "val_acc_max": 1.0,
+  "pooled_val_acc": 0.948,
+  "recall_jump": 0.983,
+  "recall_kick": 0.918,
+  "recall_squat": 0.955,
+  "most_confused": "kick→squat (17)"
+}

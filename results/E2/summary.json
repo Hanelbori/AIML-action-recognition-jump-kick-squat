@@ -1,0 +1,21 @@
+{
+  "exp": "E2",
+  "change": "전처리: 30fps 리샘플링 + 짧은 검출 실패 구간 보간",
+  "eval": "LOVO 5-fold",
+  "model": "mlp",
+  "n_features": 99,
+  "input_shape": "(B, 30, 99)",
+  "n_params": 388739,
+  "train_acc": 1.0,
+  "n_seeds": 3,
+  "val_acc_mean": 0.875,
+  "val_acc_std": 0.134,
+  "seed_std": 0.006,
+  "val_acc_min": 0.654,
+  "val_acc_max": 0.989,
+  "pooled_val_acc": 0.9,
+  "recall_jump": 0.983,
+  "recall_kick": 0.891,
+  "recall_squat": 0.836,
+  "most_confused": "kick→jump (29)"
+}

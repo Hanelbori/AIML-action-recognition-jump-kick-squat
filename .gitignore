@@ -1,0 +1,30 @@
+# 영상은 로컬에만 보관합니다. 테스트 폴더에는 정답 CSV만 올립니다.
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+data/raw_videos/
+data/output/
+data/test_videos/*
+!data/test_videos/*_labels.csv
+
+# p2가 다시 만드는 중간 데이터
+data/dataset/*.pkl
+
+# 이 PC의 실행 도구와 로그
+/cleanup.bat
+/run_*.bat
+/results/run_log*.txt
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+
+# 보고서와 영상은 과제 시스템에 별도로 제출합니다.
+*.pdf
+*.pptx
